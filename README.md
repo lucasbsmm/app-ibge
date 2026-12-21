@@ -2,7 +2,7 @@
 
 Aplicativo mobile em React Native (Expo) que identifica o município onde o usuário está e mostra os dados de alfabetização do Censo 2022 (IBGE) daquele município, comparando com a média do Brasil. O histórico das consultas é guardado em um backend próprio.
 
-O backend fica em outro repositório: `backend-ibge` (coloque aqui o link do seu repositório).
+O backend fica em outro repositório: `backend-ibge` (https://github.com/lucasbsmm/backend-ibge).
 
 ## API escolhida e justificativa
 
